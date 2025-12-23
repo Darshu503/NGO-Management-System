@@ -1,0 +1,372 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@100;200;300;400;500;600;700&display=swap');
+*{
+    font-family: 'Josefin Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+/* ----------------------pre define start------------------------- */
+a{
+    text-decoration: none;
+}
+li{
+    list-style: none;
+}
+.btn{
+    background: #dfe9f5;
+    color: #333;
+    padding: 10px 5px;
+    border-radius: 10px;
+    margin: 20px 10px 20px; 
+    text-align: center;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    /* box-shadow: 0 2px 10px 0 rgba(0, 0, 0, 0.3); */
+}
+.btn:hover{
+    box-shadow: 0 5px 15px 0 rgba(0, 0, 0, 0.3);
+    background: #dfe9f5;
+}
+/* ----------------------pre define end------------------------- */
+body{
+    background: #dfe9f5;
+}
+.container{
+    display: flex;
+}
+nav{
+    position: relative;
+    top: 0;
+    bottom: 0;
+    height: 100vh;
+    left: 0;
+    background: #fff;
+    width: 280px;
+    /* overflow: hidden; */
+    box-sizing: 0 20px 35px rgba(0,0,0,.1);
+}
+.logo{
+    text-align: center;
+    display: flex;
+    margin: 15px 0px 10px 0px;
+}
+.logo img{
+    /* width: 200px; */
+    height: 70px;
+}
+.logo h3{
+    text-align: center;
+    margin: 20px 10px 20px;
+}
+.logo a{
+    font-weight: bold;
+    padding-left: 15px;
+    font-size: 18px;
+    text-transform: uppercase;
+    color: #0d9979;
+}
+.nav-link a{
+    position: relative;
+    color: rgb(85, 83, 83);
+    font-size: 14px;
+    display: table;
+    width: 280px;
+    padding: 10px 20px;
+}
+.nav-link a:hover{
+    background: #eee;
+}
+
+nav i{
+    position: relative;
+    width: 70px;
+    height: 40px;
+    top: 14px;
+    font-size: 20px;
+    text-align: center;
+}
+.nav-item{
+    position: relative;
+    top: 12px;
+    margin-left: 10px;
+}
+.logout{
+    position: absolute;
+    bottom: 0;
+}
+
+/* main section */
+
+.main {
+    position: relative;
+    padding: 20px;
+    width: 100%;
+}
+.main-top{
+    display: flex;
+    width: 100%;
+}
+.main .main-top h1{
+    color:  rgb(81, 81, 81);
+    font-size: 30px;
+}
+.main-top i{
+    position: absolute;
+    right: 0;
+    margin: 10px 30px;
+    color: rgb(110, 109, 109);
+    cursor: pointer;
+}
+.main h2{
+    margin-top: 30px;
+    
+}
+.main-skills{
+    display: flex;
+    margin-top: 20px;
+}
+.main-skills .card{
+    width: 25%;
+    margin: 10px;
+    background: #fff;
+    text-align: center;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow:0 1rem 1.5rem rgba(0,0,0,0.2);
+    font-size: 20px;
+    transition: all 0.3 ease;
+}
+.main-skills .card h3{
+    margin: 10px;
+    text-transform: capitalize;
+}
+.main-skills .card p{
+    font-size: 15px;
+}
+.main-skills .card button{
+    background: orangered;
+    color: #fff;
+    padding: 7px 15px;
+    border-radius: 10px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+.main-skills .card button:hover{
+    background: rgba(223, 70, 15, 0.856);
+}
+.main-skills .card i{
+    font-size: 30px;
+    padding: 10px;
+}
+
+
+
+/* footer */
+.footer{
+    width: 100%;
+    background: #fff;
+}
+.footer .footer-content{
+    display: flex;
+    justify-content: center;
+    color: #666;
+    padding : 15px;
+}
+.footer .footer-content p{
+    font-size: 20px;
+    text-align: center;
+    margin-left: 60px;
+}
+.footer .footer-content span{
+    color: #0d9979;
+}
+.footer .footer-content i{
+    color: red;
+}
+
+
+
+/* ----------------------------------Profile page------------------------------------ */
+
+
+.main .profile .pro-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.main .profile .pro-top .pro-title{
+    margin: 30px 10px 30px;
+    /* color: #444; */
+    font-size: 20px;
+}
+.main .profile .pro-table table{
+    width: 100%;
+    color: #666;
+    text-align: center;
+    transition: all 0.3s ease;
+    padding: 20px;
+    border-radius: 10px;
+}
+/* Ensure buttons align properly in the table */
+.main .profile .pro-table td.action-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px; /* Adds spacing between buttons */
+}
+
+/* Ensure buttons inside form are inline */
+.main .profile .pro-table td.action-buttons form {
+    display: inline-block;
+}
+
+
+.main .profile .pro-table table:hover{
+    box-shadow: 0 2px 10px 0 rgba(0, 0, 0, 0.3);
+}
+.main .profile .pro-table .btn-edit{
+    background: rgb(120, 236, 120);
+    color: #fff;
+    font-size: 20px;
+    padding: 10px 20px;
+}   
+.main .profile .pro-table .btn-delete{
+    background: rgb(255, 90, 90);
+    color: #fff;
+    font-size: 20px;
+    padding: 10px 20px;
+}   
+
+/* ----------------------------------Event Page------------------------------------ */
+
+.main .profile .event-table table {
+    width: 100%;
+    color: #666;
+    text-align: center;
+    transition: all 0.3s ease;
+    padding: 20px;
+    border-radius: 10px;
+    border-collapse: separate;
+    border-spacing: 0 10px; /* Adds space between rows */
+}
+
+.main .profile .event-table table:hover {
+    box-shadow: 0 2px 10px 0 rgba(0, 0, 0, 0.3);
+}
+
+.main .profile .event-table tr {
+    background: #fff; /* Ensures clear row separation */
+}
+
+.main .profile .event-table .btn-edit {
+    background: rgb(120, 236, 120);
+    color: #fff;
+    font-size: 20px;
+    padding: 10px 20px;
+}
+
+.main .profile .event-table .btn-delete {
+    background: rgb(255, 90, 90);
+    color: #fff;
+    font-size: 20px;
+    padding: 10px 20px;
+}
+
+
+/* ----------------------------------admin edit page------------------------------------ */
+
+.form-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }
+ 
+ .form-container form{
+    padding:20px;
+    border-radius: 5px;
+    box-shadow: 0 5px 10px rgba(0,0,0,.1);
+    background: #dfe9f5;
+    width: 90%;
+ }
+ .form-container .form-group label{
+    margin: 25px 0 20px;
+    padding: 20px 10px 10px;
+ }
+ 
+ .form-container form h3{
+    font-size: 30px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    color:#333;
+ }
+ 
+ .form-container form input{
+    width: 100%;
+    padding:10px 15px;
+    font-size: 17px;
+    margin:8px 0;
+    background: #eee;
+    border-radius: 5px;
+ }
+ .form-container form textarea{
+    width: 100%;
+    padding:10px 15px;
+    font-size: 17px;
+    margin:8px 0;
+    background: #eee;
+    border-radius: 5px;
+ }
+ .form-container form select{
+    width: 100%;
+    padding:10px 15px;
+    font-size: 17px;
+    margin:8px 0;
+    background: #eee;
+    border-radius: 5px;
+ }
+
+ .form-container form .form-btn{
+    color:#fff;
+    text-transform: capitalize;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 10px;
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+.form-container form .form-btn:hover{
+    box-shadow: 0 5px 10px rgba(0,0,0,.1);
+}
+
+.form-container form .update{
+    background: rgb(120, 236, 120);
+}
+.form-container form .cancel{
+    background: rgb(255, 90, 90);
+}
+
+
+/* ----------------------------------donation page------------------------------------ */
+
+.main .profile .don-table table{
+    width: 90%;
+    color: #666;
+    text-align: center;
+    transition: all 0.3s ease;
+    font-size: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    /* margin-top: 60px; */
+}
+.main .profile .don-table table:hover{
+    box-shadow: 0 2px 10px 0 rgba(0, 0, 0, 0.3);
+}
